@@ -115,7 +115,7 @@ STATIC long long solve_h48_dispatch(
 		return err;
 
 	return solve_h48(oc, (uint8_t)minmoves, (uint8_t)maxmoves,
-	    (uint8_t)maxsols, (uint8_t)optimal, (uint8_t)threads,
+	    (uint64_t)maxsols, (uint8_t)optimal, (uint8_t)threads,
 	    data_size, data, sols_size, sols, stats,
 	    poll_status, poll_status_data);
 }
